@@ -1,0 +1,41 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Set up Supabase backend infrastructure",
+        "details": "Create Supabase project with database tables for storing URLs, content extractions, and generated articles. Set up authentication and storage buckets.",
+        "status": "completed",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Research and configure Google Gemini Flash Lite API integration",
+        "details": "Research Gemini Flash Lite API with Google Search grounding capabilities, URL context processing, and optimal configuration for content summarization tasks.",
+        "status": "completed",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "Build full-stack web application",
+        "details": "Develop React frontend with URL input interface, content preview, and article display. Create Supabase edge functions for content extraction, AI processing, and article generation following the Medium-style format specifications.",
+        "status": "completed",
+        "priority": "high"
+      },
+      "4": {
+        "id": "4",
+        "content": "Implement content extraction and processing pipeline",
+        "details": "Build robust content extraction from URLs, batch processing for multiple URLs, content preprocessing, and integration with Gemini API for intelligent summarization. **NEW:** Add YouTube video analysis capability using Google Gemini Flash Lite's video processing with file_uri and mime_type 'video/*' for direct video content analysis.",
+        "status": "in_progress",
+        "priority": "medium"
+      },
+      "5": {
+        "id": "5",
+        "content": "Deploy and test the complete system",
+        "details": "Deploy the application, test with various URL types and content sources (including YouTube videos), validate Medium-style formatting output, and ensure proper error handling for both web content and video analysis.",
+        "status": "pending",
+        "priority": "medium"
+      }
+    }
+  }
+}
